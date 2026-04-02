@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1A100B"/>
+      <stop offset="100%" stop-color="#3B2018"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="65%" r="50%">
+      <stop offset="0%" stop-color="#E64A19" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#E64A19" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFD60A"/>
+      <stop offset="100%" stop-color="#E64A19"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5EDE0"/>
+      <stop offset="100%" stop-color="#E8D8C4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- Warm glow -->
+  <ellipse cx="512" cy="600" rx="480" ry="420" fill="url(#glow)"/>
+
+  <!-- Glass ring accent -->
+  <circle cx="512" cy="520" r="390" fill="none"
+    stroke="rgba(255,255,255,0.07)" stroke-width="2"/>
+
+  <!-- Left ear -->
+  <ellipse cx="375" cy="248" rx="64" ry="158"
+    transform="rotate(-10 375 248)" fill="url(#body)"/>
+  <!-- Left ear inner -->
+  <ellipse cx="375" cy="258" rx="30" ry="108"
+    transform="rotate(-10 375 258)" fill="#E64A19"/>
+
+  <!-- Right ear -->
+  <ellipse cx="649" cy="248" rx="64" ry="158"
+    transform="rotate(10 649 248)" fill="url(#body)"/>
+  <!-- Right ear inner -->
+  <ellipse cx="649" cy="258" rx="30" ry="108"
+    transform="rotate(10 649 258)" fill="#E64A19"/>
+
+  <!-- Head -->
+  <ellipse cx="512" cy="468" rx="210" ry="198" fill="url(#body)"/>
+
+  <!-- Body -->
+  <ellipse cx="512" cy="692" rx="182" ry="162" fill="url(#body)"/>
+
+  <!-- Eyes -->
+  <circle cx="448" cy="436" r="30" fill="#2A1510"/>
+  <circle cx="576" cy="436" r="30" fill="#2A1510"/>
+  <!-- Eye shine -->
+  <circle cx="438" cy="423" r="11" fill="white"/>
+  <circle cx="566" cy="423" r="11" fill="white"/>
+
+  <!-- Nose -->
+  <ellipse cx="512" cy="504" rx="16" ry="11" fill="#E64A19"/>
+
+  <!-- Mouth -->
+  <path d="M 496 518 Q 512 534 528 518" fill="none"
+    stroke="#C8A898" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Blushing cheeks -->
+  <ellipse cx="400" cy="490" rx="36" ry="18"
+    fill="#E64A19" opacity="0.18"/>
+  <ellipse cx="624" cy="490" rx="36" ry="18"
+    fill="#E64A19" opacity="0.18"/>
+
+  <!-- Flame -->
+  <path d="
+    M 512 842
+    C 466 800 436 748 452 702
+    C 462 672 484 688 484 688
+    C 474 656 490 622 512 608
+    C 534 622 550 656 540 688
+    C 540 688 562 672 572 702
+    C 588 748 558 800 512 842 Z
+  " fill="url(#fire)"/>
+
+  <!-- Flame inner highlight -->
+  <path d="
+    M 512 800
+    C 496 778 487 752 495 730
+    C 501 714 512 722 512 722
+    C 512 722 523 714 529 730
+    C 537 752 528 778 512 800 Z
+  " fill="white" opacity="0.4"/>
+
+  <!-- Bottom brand strip -->
+  <rect x="0" y="900" width="1024" height="124" fill="rgba(0,0,0,0.35)"/>
+  <text x="512" y="982" text-anchor="middle"
+    font-family="'PingFang SC','Noto Sans SC',sans-serif"
+    font-size="82" font-weight="700" letter-spacing="8"
+    fill="#F5EDE0">冷吃兔</text>
+</svg>
